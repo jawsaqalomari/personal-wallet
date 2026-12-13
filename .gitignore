@@ -1,0 +1,10 @@
+# build output
+wallet
+wallet.exe
+*.o
+
+# personal data written next to the program
+/wallet.txt
+
+# editor settings
+.vscode/

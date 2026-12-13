@@ -1,0 +1,10 @@
+6
+Home
+Food
+Travel
+Party
+Scholarship
+Salary
+2
+2026-10-01 I 250000 5
+2026-10-03 E 4500 2
